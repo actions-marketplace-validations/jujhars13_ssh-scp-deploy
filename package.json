@@ -17,7 +17,7 @@
   },
   "homepage": "https://github.com/ilCollez/ssh-scp-deploy#readme",
   "dependencies": {
-    "@actions/core": "^1.11.1",
+    "@actions/core": "^2.0.2",
     "axios": "^1.8.4",
     "glob": "^11.0.1",
     "node-ssh": "^13.2.1",
